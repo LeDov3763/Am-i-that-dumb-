@@ -1,0 +1,122 @@
+{
+  "id": "/je-saurai/",
+  "name": "Am I That Dumb? · le quiz qui te prouve que non",
+  "short_name": "Am I That Dumb?",
+  "description": "Plus de 7 000 questions avec leurs explications, des parcours pour tes examens (bac, brevet, TOEFL, code de la route…), un défi chrono, des duels entre amis et une soirée buzzer. Marche aussi sans Internet.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffcf3a",
+  "theme_color": "#ffcf3a",
+  "categories": [
+    "education",
+    "games",
+    "entertainment"
+  ],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": [
+      "focus-existing",
+      "auto"
+    ]
+  },
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Réviser",
+      "short_name": "Réviser",
+      "description": "Reprendre tes cartes là où tu t'étais arrêté",
+      "url": "./?go=rev",
+      "icons": [
+        {
+          "src": "sc-rev.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Question du jour",
+      "short_name": "Du jour",
+      "description": "La question du jour, en une minute",
+      "url": "./?go=qdj",
+      "icons": [
+        {
+          "src": "sc-qdj.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Défi chrono",
+      "short_name": "Chrono",
+      "description": "4 manches contre la montre, 3 vies",
+      "url": "./?go=chrono",
+      "icons": [
+        {
+          "src": "sc-chrono.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Duel avec un ami",
+      "short_name": "Duel",
+      "description": "Les mêmes questions, chacun sur son téléphone",
+      "url": "./?go=duel",
+      "icons": [
+        {
+          "src": "sc-duel.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "shot-phone.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Réviser : une question, son explication, et tu tries tes cartes"
+    },
+    {
+      "src": "shot-desktop.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Sur ordinateur, tout le menu reste à portée de main"
+    }
+  ]
+}
